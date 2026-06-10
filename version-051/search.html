@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>搜索筛选-国产免费影视点播频道_在线观看高清电影、热播电视剧-好看国产剧</title>
+  <meta name="description" content="搜索国产免费影视点播频道全部电影、电视剧、热播剧集和高清影视内容。">
+  <meta name="keywords" content="国产免费影视点播频道_在线观看高清电影、热播电视剧-好看国产剧,国产,视频,免费,在线观看,高清,影视大全,搜索,筛选">
+  <meta name="robots" content="index,follow">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="好看国产剧首页">
+        <span class="brand-mark">影</span>
+        <span class="brand-text">好看国产剧</span>
+      </a>
+      <nav class="desktop-nav" aria-label="主导航">
+        <a class="nav-link" href="index.html">首页</a>
+        <a class="nav-link" href="categories.html">分类</a>
+        <a class="nav-link" href="rankings.html">排行榜</a>
+        <a class="nav-link is-active" href="search.html">搜索筛选</a>
+        <a class="nav-link" href="category-cinema.html">高清电影</a>
+        <a class="nav-link" href="category-series.html">电视剧</a>
+      </nav>
+      <button class="mobile-menu-button" type="button" data-mobile-menu aria-label="打开导航">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" data-mobile-nav aria-label="移动端导航">
+        <a class="mobile-nav-link" href="index.html">首页</a>
+        <a class="mobile-nav-link" href="categories.html">分类</a>
+        <a class="mobile-nav-link" href="rankings.html">排行榜</a>
+        <a class="mobile-nav-link is-active" href="search.html">搜索筛选</a>
+        <a class="mobile-nav-link" href="category-cinema.html">高清电影</a>
+        <a class="mobile-nav-link" href="category-series.html">电视剧</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero">
+      <div class="section-inner">
+        <span class="section-eyebrow">Search</span>
+        <h1>搜索与筛选</h1>
+        <p>可按影片名称、简介、地区、类型、年份、标签和分类快速筛选全部影片。</p>
+      </div>
+    </section>
+    <section class="section-inner section-block">
+      <div class="search-panel">
+        <label>
+          <span>关键词</span>
+          <input type="search" id="searchKeyword" placeholder="例如：国产、爱情、2024、悬疑、片名">
+        </label>
+        <label>
+          <span>分类</span>
+          <select id="searchCategory">
+            <option value="">全部分类</option>
+            <option value="hot">热播精选</option>
+            <option value="domestic">国产好剧</option>
+            <option value="cinema">高清电影</option>
+            <option value="series">热播电视剧</option>
+            <option value="suspense">悬疑惊悚</option>
+            <option value="romance">爱情喜剧</option>
+            <option value="fantasy">奇幻科幻</option>
+            <option value="global">海外剧场</option>
+            <option value="animation">动漫综艺</option>
+            <option value="library">最新片库</option>
+          </select>
+        </label>
+        <label>
+          <span>类型</span>
+          <select id="searchType">
+            <option value="">全部类型</option>
+            <option value="电影">电影</option>
+            <option value="电视剧">电视剧</option>
+            <option value="剧集">剧集</option>
+            <option value="动画">动画</option>
+          </select>
+        </label>
+      </div>
+      <div class="search-summary" id="searchSummary">正在加载影片索引...</div>
+      <div class="movie-grid" id="searchResults"></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">好看国产剧</div>
+          <p>国产免费影视点播频道，支持在线观看高清电影和热播电视剧，频道内容多样，播放体验优良。</p>
+        </div>
+        <div>
+          <h3>快速导航</h3>
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="categories.html">分类总览</a></li>
+            <li><a href="rankings.html">热播排行榜</a></li>
+            <li><a href="search.html">搜索筛选</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>影视分类</h3>
+          <ul>
+          <li><a href="category-hot.html">热播精选</a></li>
+          <li><a href="category-domestic.html">国产好剧</a></li>
+          <li><a href="category-cinema.html">高清电影</a></li>
+          <li><a href="category-series.html">热播电视剧</a></li>
+          <li><a href="category-suspense.html">悬疑惊悚</a></li>
+          <li><a href="category-romance.html">爱情喜剧</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 好看国产剧. 保留所有权利。</span>
+        <span>高清电影 · 热播电视剧 · 免费影视点播</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/movie-data.js" defer></script>
+  <script src="assets/app.js" defer data-page="search"></script>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?95df08bc498ee0333203841fd6fee1eb";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
